@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" role="img" aria-label="apitape terminal demo">
+  <rect width="920" height="470" rx="16" fill="#0A0A0B"/>
+  <circle cx="34" cy="34" r="8" fill="#F2AA31"/><circle cx="62" cy="34" r="8" fill="#24B3A7"/><circle cx="90" cy="34" r="8" fill="#7CB3AE"/>
+  <text x="460" y="40" text-anchor="middle" font-family="ui-monospace,Menlo,Consolas,monospace" font-size="15" fill="#7CB3AE">apitape</text>
+  <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="17">
+    <text x="36" y="88" fill="#F2AA31">$</text><text x="62" y="88" fill="#FFFFFF">apitape record --upstream https://api.example.com --tape tapes/api.json</text>
+    <text x="36" y="118" fill="#B7E4DE">apitape 0.1.0 record listening on http://127.0.0.1:8787 tape=tapes/api.json</text>
+    <text x="36" y="148" fill="#B7E4DE">apitape: record GET /devices/1 -&gt; 200</text>
+    <text x="36" y="196" fill="#F2AA31">$</text><text x="62" y="196" fill="#FFFFFF">grep -c secret tapes/api.json   # Authorization + api_key + token field</text>
+    <text x="36" y="226" fill="#B7E4DE">0   (stored as &lt;redacted&gt;)</text>
+    <text x="36" y="274" fill="#F2AA31">$</text><text x="62" y="274" fill="#FFFFFF">apitape replay --tape tapes/api.json   # upstream mati, full offline</text>
+    <text x="36" y="304" fill="#B7E4DE">apitape: replay GET /devices/1 -&gt; 200</text>
+    <text x="36" y="334" fill="#B7E4DE">{"id":1,"name":"smartbin","token":"&lt;redacted&gt;"}</text>
+    <text x="36" y="382" fill="#F2AA31">$</text><text x="62" y="382" fill="#FFFFFF">curl localhost:8787/unknown</text>
+    <text x="36" y="412" fill="#F2AA31">404 {"closest":["GET /devices/1"],"error":"no tape entry matches..."}</text>
+  </g>
+</svg>

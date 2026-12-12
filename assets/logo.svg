@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="apitape logo">
+  <rect width="128" height="128" rx="28" fill="#0E4440"/>
+  <rect x="22" y="34" width="84" height="60" rx="10" fill="none" stroke="#24B3A7" stroke-width="7"/>
+  <circle cx="44" cy="64" r="11" fill="none" stroke="#7CB3AE" stroke-width="6"/>
+  <circle cx="84" cy="64" r="11" fill="none" stroke="#7CB3AE" stroke-width="6"/>
+  <path d="M58 52l16 12-16 12z" fill="#F2AA31"/>
+</svg>

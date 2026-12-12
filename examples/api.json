@@ -1,0 +1,33 @@
+{
+    "entries": [
+        {
+            "request": {
+                "headers": [
+                    [
+                        "authorization",
+                        "<redacted>"
+                    ]
+                ],
+                "method": "GET",
+                "path": "/devices/1",
+                "query": [
+                    [
+                        "api_key",
+                        "<redacted>"
+                    ]
+                ]
+            },
+            "response": {
+                "body": "{\"id\":1,\"name\":\"smartbin\",\"token\":\"<redacted>\"}",
+                "headers": [
+                    [
+                        "content-type",
+                        "application/json"
+                    ]
+                ],
+                "status": 200
+            }
+        }
+    ],
+    "version": 1
+}

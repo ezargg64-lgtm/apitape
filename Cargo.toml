@@ -1,0 +1,26 @@
+[package]
+name = "apitape"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Offline API replay proxy: record HTTP traffic to a diffable JSON tape (secrets scrubbed by default), replay it offline, or mimic with record-on-miss."
+repository = "https://github.com/ezargg64-lgtm/apitape"
+keywords = ["api", "proxy", "mock", "replay", "testing"]
+categories = ["command-line-utilities", "development-tools::testing"]
+
+[[bin]]
+name = "apitape"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+ureq = { version = "3", default-features = false, features = ["rustls-no-provider", "rustls-webpki-roots"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
